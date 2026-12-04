@@ -17,9 +17,9 @@ _Practical guide for developers to monetize their technical skills and increase 
 
 <!--START_SECTION:activity-->
 
-1. 🎉 Merged PR [#8](https://github.com/edisonaugusthy/multi-device-viewer/pull/8) in [edisonaugusthy/multi-device-viewer](https://github.com/edisonaugusthy/multi-device-viewer)
-2. 💪 Opened PR [#8](https://github.com/edisonaugusthy/multi-device-viewer/pull/8) in [edisonaugusthy/multi-device-viewer](https://github.com/edisonaugusthy/multi-device-viewer)
-3. 🗣 Commented on [#7](https://github.com/edisonaugusthy/multi-device-viewer/issues/7#issuecomment-7239294688) in [edisonaugusthy/multi-device-viewer](https://github.com/edisonaugusthy/multi-device-viewer)
-4. 🔒 Closed issue [#7](https://github.com/edisonaugusthy/multi-device-viewer/issues/7) in [edisonaugusthy/multi-device-viewer](https://github.com/edisonaugusthy/multi-device-viewer)
-5. 🚀 Published release [Image Manager 0.1.10](https://github.com/edisonaugusthy/MacUtilityKit-Releases/releases/tag/image-manager-v0.1.10-signed) in [edisonaugusthy/MacUtilityKit-Releases](https://github.com/edisonaugusthy/MacUtilityKit-Releases)
+1. 🗣 Commented on [#9](https://github.com/edisonaugusthy/multi-device-viewer/issues/9#issuecomment-7417278721) in [edisonaugusthy/multi-device-viewer](https://github.com/edisonaugusthy/multi-device-viewer)
+2. 🎉 Merged PR [#8](https://github.com/edisonaugusthy/multi-device-viewer/pull/8) in [edisonaugusthy/multi-device-viewer](https://github.com/edisonaugusthy/multi-device-viewer)
+3. 💪 Opened PR [#8](https://github.com/edisonaugusthy/multi-device-viewer/pull/8) in [edisonaugusthy/multi-device-viewer](https://github.com/edisonaugusthy/multi-device-viewer)
+4. 🗣 Commented on [#7](https://github.com/edisonaugusthy/multi-device-viewer/issues/7#issuecomment-7239294688) in [edisonaugusthy/multi-device-viewer](https://github.com/edisonaugusthy/multi-device-viewer)
+5. 🔒 Closed issue [#7](https://github.com/edisonaugusthy/multi-device-viewer/issues/7) in [edisonaugusthy/multi-device-viewer](https://github.com/edisonaugusthy/multi-device-viewer)
 <!--END_SECTION:activity-->
