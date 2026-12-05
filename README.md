@@ -17,9 +17,9 @@ _Practical guide for developers to monetize their technical skills and increase 
 
 <!--START_SECTION:activity-->
 
-1. 🗣 Commented on [#9](https://github.com/edisonaugusthy/multi-device-viewer/issues/9#issuecomment-7417278721) in [edisonaugusthy/multi-device-viewer](https://github.com/edisonaugusthy/multi-device-viewer)
-2. 🎉 Merged PR [#8](https://github.com/edisonaugusthy/multi-device-viewer/pull/8) in [edisonaugusthy/multi-device-viewer](https://github.com/edisonaugusthy/multi-device-viewer)
-3. 💪 Opened PR [#8](https://github.com/edisonaugusthy/multi-device-viewer/pull/8) in [edisonaugusthy/multi-device-viewer](https://github.com/edisonaugusthy/multi-device-viewer)
-4. 🗣 Commented on [#7](https://github.com/edisonaugusthy/multi-device-viewer/issues/7#issuecomment-7239294688) in [edisonaugusthy/multi-device-viewer](https://github.com/edisonaugusthy/multi-device-viewer)
-5. 🔒 Closed issue [#7](https://github.com/edisonaugusthy/multi-device-viewer/issues/7) in [edisonaugusthy/multi-device-viewer](https://github.com/edisonaugusthy/multi-device-viewer)
+1. 🗣 Commented on [#10](https://github.com/edisonaugusthy/multi-device-viewer/issues/10#issuecomment-7435556676) in [edisonaugusthy/multi-device-viewer](https://github.com/edisonaugusthy/multi-device-viewer)
+2. 🗣 Commented on [#9](https://github.com/edisonaugusthy/multi-device-viewer/issues/9#issuecomment-7417278721) in [edisonaugusthy/multi-device-viewer](https://github.com/edisonaugusthy/multi-device-viewer)
+3. 🎉 Merged PR [#8](https://github.com/edisonaugusthy/multi-device-viewer/pull/8) in [edisonaugusthy/multi-device-viewer](https://github.com/edisonaugusthy/multi-device-viewer)
+4. 💪 Opened PR [#8](https://github.com/edisonaugusthy/multi-device-viewer/pull/8) in [edisonaugusthy/multi-device-viewer](https://github.com/edisonaugusthy/multi-device-viewer)
+5. 🗣 Commented on [#7](https://github.com/edisonaugusthy/multi-device-viewer/issues/7#issuecomment-7239294688) in [edisonaugusthy/multi-device-viewer](https://github.com/edisonaugusthy/multi-device-viewer)
 <!--END_SECTION:activity-->
