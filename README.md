@@ -17,9 +17,9 @@ _Practical guide for developers to monetize their technical skills and increase 
 
 <!--START_SECTION:activity-->
 
-1. 💪 Opened PR [#16](https://github.com/edisonaugusthy/multi-device-viewer/pull/16) in [edisonaugusthy/multi-device-viewer](https://github.com/edisonaugusthy/multi-device-viewer)
-2. 💪 Opened PR [#15](https://github.com/edisonaugusthy/multi-device-viewer/pull/15) in [edisonaugusthy/multi-device-viewer](https://github.com/edisonaugusthy/multi-device-viewer)
-3. 🎉 Merged PR [#14](https://github.com/edisonaugusthy/multi-device-viewer/pull/14) in [edisonaugusthy/multi-device-viewer](https://github.com/edisonaugusthy/multi-device-viewer)
-4. 💪 Opened PR [#14](https://github.com/edisonaugusthy/multi-device-viewer/pull/14) in [edisonaugusthy/multi-device-viewer](https://github.com/edisonaugusthy/multi-device-viewer)
-5. 🎉 Merged PR [#12](https://github.com/edisonaugusthy/multi-device-viewer/pull/12) in [edisonaugusthy/multi-device-viewer](https://github.com/edisonaugusthy/multi-device-viewer)
+1. ℹ️ Assigned PR [#19](https://github.com/edisonaugusthy/multi-device-viewer/pull/19) in [edisonaugusthy/multi-device-viewer](https://github.com/edisonaugusthy/multi-device-viewer)
+2. 💪 Opened PR [#19](https://github.com/edisonaugusthy/multi-device-viewer/pull/19) in [edisonaugusthy/multi-device-viewer](https://github.com/edisonaugusthy/multi-device-viewer)
+3. 🎉 Merged PR [#18](https://github.com/edisonaugusthy/multi-device-viewer/pull/18) in [edisonaugusthy/multi-device-viewer](https://github.com/edisonaugusthy/multi-device-viewer)
+4. ℹ️ Assigned PR [#18](https://github.com/edisonaugusthy/multi-device-viewer/pull/18) in [edisonaugusthy/multi-device-viewer](https://github.com/edisonaugusthy/multi-device-viewer)
+5. 💪 Opened PR [#18](https://github.com/edisonaugusthy/multi-device-viewer/pull/18) in [edisonaugusthy/multi-device-viewer](https://github.com/edisonaugusthy/multi-device-viewer)
 <!--END_SECTION:activity-->
