@@ -17,9 +17,9 @@ _Practical guide for developers to monetize their technical skills and increase 
 
 <!--START_SECTION:activity-->
 
-1. 🔒 Closed issue [#10](https://github.com/edisonaugusthy/multi-device-viewer/issues/10) in [edisonaugusthy/multi-device-viewer](https://github.com/edisonaugusthy/multi-device-viewer)
-2. 🔒 Closed issue [#9](https://github.com/edisonaugusthy/multi-device-viewer/issues/9) in [edisonaugusthy/multi-device-viewer](https://github.com/edisonaugusthy/multi-device-viewer)
-3. 🎉 Merged PR [#19](https://github.com/edisonaugusthy/multi-device-viewer/pull/19) in [edisonaugusthy/multi-device-viewer](https://github.com/edisonaugusthy/multi-device-viewer)
-4. 🚀 Published release [Image Manager 0.1.11](https://github.com/edisonaugusthy/MacUtilityKit-Releases/releases/tag/image-manager-v0.1.11) in [edisonaugusthy/MacUtilityKit-Releases](https://github.com/edisonaugusthy/MacUtilityKit-Releases)
-5. 🚀 Published release [Harbor 0.9.0](https://github.com/edisonaugusthy/MacUtilityKit-Releases/releases/tag/harbor-v0.9.0) in [edisonaugusthy/MacUtilityKit-Releases](https://github.com/edisonaugusthy/MacUtilityKit-Releases)
+1. 🚀 Published release [Version 1.1](https://github.com/edisonaugusthy/home-3d/releases/tag/v1.1.0) in [edisonaugusthy/home-3d](https://github.com/edisonaugusthy/home-3d)
+2. 🚀 Published release [Version 1.0](https://github.com/edisonaugusthy/home-3d/releases/tag/v1.0.0) in [edisonaugusthy/home-3d](https://github.com/edisonaugusthy/home-3d)
+3. 🔒 Closed issue [#10](https://github.com/edisonaugusthy/multi-device-viewer/issues/10) in [edisonaugusthy/multi-device-viewer](https://github.com/edisonaugusthy/multi-device-viewer)
+4. 🔒 Closed issue [#9](https://github.com/edisonaugusthy/multi-device-viewer/issues/9) in [edisonaugusthy/multi-device-viewer](https://github.com/edisonaugusthy/multi-device-viewer)
+5. 🎉 Merged PR [#19](https://github.com/edisonaugusthy/multi-device-viewer/pull/19) in [edisonaugusthy/multi-device-viewer](https://github.com/edisonaugusthy/multi-device-viewer)
 <!--END_SECTION:activity-->
